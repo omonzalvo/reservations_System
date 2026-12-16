@@ -24,3 +24,12 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Calendario: días ocupados */
+.dia-ocupado {
+  background-color: #fee2e2;
+  color: #b91c1c;
+  text-decoration: line-through;
+  opacity: 1 !important;
+  border-radius: 6px;
+}
